@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Project</title>
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="bg-gray-900 text-gray-100" >
+    <!-- navbar -->
+
+    <nav class="bg-gray-800 px-6 py-4 flex items-center justify-between sticky top-0 z-50 text-white">
+        <h1 class="text-2xl font-bold text-blue-400">SaaSly</h1>
+        <ul class="hidden md:flex space-x-6">
+            <li><a href="#" class="hovor:text-blue-500">Features</a></li>
+            <li><a href="#" class="hovor:text-blue-500">Pricing</a></li>
+            <li><a href="#" class="hovor:text-blue-500">Contact</a> </li>
+        </ul>
+        <button class="md:hidden text-2xl text-white">&#97761;</button>
+    </nav>
+    <!-- hero section -->
+
+    <section class="bg-gray-900 py-12 flex flex-col-reverse md:flex-row items-center justify-center gap-8">
+        <div clas="md:w-1/2 space-y-4 text-center md:text-left">
+            <h2 class="text-4xl font-bold text-white">Build your Saas website faster</h2>
+            <p class="text-gray-400">Tailwind css lets you build modern without writing custom css</p>
+            <button class="bg-blue-600 text-white px-6 py-2 rounded-md">Get Started</button>
+        </div>
+        <div class="md:w-1/2">
+            <img src="https://images.unsplash.com/photo-1750779940369-2b817adea9d7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDMyMXw2c01WalRMU2tlUXx8ZW58MHx8fHx8" class="rounded-lg shadow-md" alt="">
+        </div>
+ </section>
+ <!-- features section -->
+<section class="py-12 px-6 bg-gray-800">
+<h2 class="text-3xl font-semibold text-center tect-white mb-10">Core Features</h2>
+<div class="grid grid-cols-12 gap-6">
+<div class="col-span-12 md:col-span-6 lg:col-span-4 p-6 bg-gray-600 rounded shadow text-center">
+    <h3 class="font-bold text-lg mb-2 text-white">Fast Performance</h3>
+    <p class="text-sm text-gray-300">Optimized for speed and performance</p>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-4 p-6 bg-gray-600 rounded shadow text-center">
+    <h3 class="font-bold text-lg mb-2 text-white">Responsive Design</h3>
+    <p class="text-sm text-gray-300">Mobile-first lay out for all design</p>
+</div>
+<div class="col-span-12 md:col-span-6 lg:col-span-4 p-6 bg-gray-600 rounded shadow text-center">
+    <h3 class="font-bold text-lg mb-2 text-white">Easy Customization</h3>
+    <p class="text-sm text-gray-300">Style with utilities only</p>
+</div>
+</div>
+</section>
+<!-- pricing section -->
+
+<section class="py-12 px-6 bg-gray-900">
+    <h2 class="text-3xl font-semibold text-center tect-white mb-10">Pricing Plans</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-800 p-6 rounded-lg shadow-md text-center">
+            <h3 class="text-xl mb-2 font-bold text-white">Basic</h3>
+            <p class="text-2xl mb-4 font-semibold text-blue-400">$19/mo</p>
+            <ul class="text-sm text-gray-300 space-y-2 mb-4">
+                <li>✔ 1 Project</li>
+                <li>✔ Basic Support</li>
+            </ul>
+            <button class="bg-blue-600 text-white px-4 py-2">Choose Plan</button>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-md text-center">
+            <h3 class="text-xl mb-2 font-bold text-white">Pro</h3>
+            <p class="text-2xl mb-4 font-semibold text-blue-400">$49/mo</p>
+            <ul class="text-sm text-gray-300 space-y-2 mb-4">
+                <li>✔ 10 Project</li>
+                <li>✔ Priority Support</li>
+            </ul>
+            <button class="bg-blue-600 text-white px-4 py-2">Choose Plan</button>
+        </div>
+        <div class="bg-gray-800 p-6 rounded-lg shadow-md text-center">
+            <h3 class="text-xl mb-2 font-bold text-white">Enterprise</h3>
+            <p class="text-2xl mb-4 font-semibold text-blue-400">$99/mo</p>
+            <ul class="text-sm text-gray-300 space-y-2 mb-4">
+                <li>✔ Unlimited Project</li>
+                <li>✔ 24/7 Support</li>
+            </ul>
+            <button class="bg-blue-600 text-white px-4 py-2">Choose Plan</button>
+        </div>
+    </div>
+</section>
+<!-- contact section -->
+ <section class="py-12 px-6 bg-gray-800">
+<h2 class="text-2xl font-bold text-center tect-white mb-6">Contact us</h2>
+<form class=" max-w-2xl mx-auto bg-gray-900 rounded p-6 shadow space-y-4">
+        <!-- <h2 class="text-2xl font-bold text-center text-gray-800">Contact Us</h2> -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <input type="text" placeholder="first name" class="border border-blue-800 rounded-md px-4 py-2">
+             <input type="text" placeholder="last name" class="border border-blue-800 rounded-md px-4 py-2">
+
+        </div>
+        <input type="email" placeholder="your email" class=" w-full border border-blue-800 rounded-md px-4 py-2">
+        <textarea rows="5" placeholder="enter your message" class="w-full border border-blue-800 rounded-md px-4 py-2"></textarea>
+        <label class="inline-flex items-center space-x-2">
+            <input type="checkbox" class="form-checkbox text-blue-500 w-5 h-5">
+            <span class="text-gray-700 text-sm">I agree to the terms and condition</span>
+        </label>
+        <button type="submit" class="w-full bg-blue-700 text-white font-semibold py-2 px-4 rounded-md">Submit</button>
+    </form>
+ </section>
+
+<footer class="bg-gray-600 text-white p-6 mt-12 ">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center md:text-left">
+    <div>
+        <h3 class="font-bold text-xl mb-2">SaaSly</h3>
+        <P class="text-gray-400"> © 2025 All right reserved</P>
+    </div>
+    <div>
+        <h4 class="font-semibold mb-2">Links</h4>
+        <ul class="text-gray-300 space-y-1">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Pricing</a></li>
+     </ul>
+    </div>
+    <div>
+         <h4 class="font-semibold mb-2">Follow Us</h4>
+        <ul class="flex justify-center md:justify-start space-x-4">
+            <li><a href="#">🐦</a></li>
+             <li><a href="#">📕</a></li>
+            <li><a href="#">📸</a></li>
+      </ul>            
+
+    </div>
+</div>
+</footer>
+
+</body>
+</html>
